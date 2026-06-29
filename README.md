@@ -17,6 +17,7 @@ Open:
 
 - Frontend: http://localhost:3000
 - Backend health: http://localhost:8000/health
+- Investigation endpoint: `POST http://localhost:8000/investigate`
 
 ## Environment
 
@@ -36,5 +37,16 @@ NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
 
 ## Current Scope
 
-This foundation does not implement Kubernetes inspection, AI reasoning,
-OpenRouter calls, InsForge integration, authentication, or realtime updates.
+This version includes Kubernetes evidence gathering through `kubectl`.
+It does not implement AI reasoning, OpenRouter calls, InsForge integration,
+authentication, or realtime updates.
+
+## Kubernetes Investigation
+
+The backend exposes `POST /investigate`, which collects:
+
+- Pod health and problematic pod states
+- Concise logs for problematic pods
+- Warning events and common failure reasons
+- Deployment replica and condition issues
+- Service and endpoint networking findings
