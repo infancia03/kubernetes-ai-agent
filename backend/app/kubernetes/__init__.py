@@ -1,1 +1,1 @@
-"""Kubernetes investigation placeholders."""
+"""Kubernetes investigation utilities."""
